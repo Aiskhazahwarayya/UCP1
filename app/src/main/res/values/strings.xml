@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">UCP1</string>
+    <string name="masuk">Masuk</string>
+    <string name="submit">Submit</string>
+    <string name="beranda">Beranda</string>
+    <string name="formulir_buku">Formulir Buku</string>
+    <string name="judul_buku">JUDUL BUKU</string>
+    <string name="kondisi_buku">KONDISI BUKU</string>
+    <string name="jenis_buku">JENIS BUKU</string>
+    <string name="lokasi_rak">LOKASI RAK</string>
+    <string name="list_data_buku">List Data Buku</string>
+    <string name="selamat_datang">Selamat Datang</string>
+</resources>

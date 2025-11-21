@@ -66,7 +66,11 @@ fun FormBuku(
     val backgroundLavender = Color(0xFFF3E5F5)
     val purpleButton = Color(0xFF7C3AED)
 
-    {
+    Column(
+        modifier = Modifier
+            .fillMaxSize()
+            .background(backgroundLavender)
+    ) {
         Box(
             modifier = Modifier
                 .fillMaxWidth()
